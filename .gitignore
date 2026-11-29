@@ -12,3 +12,13 @@ exports/
 # Cache des embeddings (recalculé automatiquement)
 data/index/
 results/*.log
+
+# Hors livrables (gardés en local)
+Projet_IA_Generative_2026_1.pdf
+Proposition_Projet_Alex_Huang.*
+generate_proposal_*.py
+report/script_video.md
+report/*.mp4
+# Journal de l application (les traces de l évaluation sont dans results/)
+data/traces.jsonl
+results/eval_20261114_091407.json
