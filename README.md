@@ -14,7 +14,7 @@
 | S1 (2 – 8 nov.) | Thème, corpus, jeu de test de 40 cas, Niveau 0 (LLM seul) | ✅ |
 | S2 (9 – 15 nov.) | Niveau 1 : RAG, sources citées, abstention | ✅ |
 | S3 (16 – 22 nov.) | Niveau 2 : agent, confirmation des actions, traces, pass^3 | ✅ |
-| S4 (23 – 30 nov.) | Extension ReWOO, analyse des échecs, rapport ✅ · vidéo à enregistrer | ⏳ |
+| S4 (23 – 30 nov.) | Extension ReWOO, analyse des échecs, [rapport](report/rapport.pdf) et [vidéo](report/video.mp4) | ✅ |
 
 ---
 
